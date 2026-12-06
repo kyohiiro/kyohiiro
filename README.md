@@ -1,6 +1,7 @@
-# Hi there, I'm Kyohiiro! 
+<p align="center">
+  <img src="about-header.svg" alt="About Me Header" />
+</p>
 
-I am a Computer Science student at **Universitas Sriwijaya**, Palembang, Indonesia, focusing on **Software Engineering**, **Web Development**, and **Game Development**. My journey is driven by a profound curiosity about complex systems and a commitment to mastering the craft of software creation.
 
 ---
 
