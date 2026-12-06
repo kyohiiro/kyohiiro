@@ -1,5 +1,4 @@
-# Hi there, I'm M. Satria Firjatullah! 
-### But you can call me **Kyohiiro** online.
+# Hi there, I'm Kyohiiro! 
 
 I am a Computer Science student at **Universitas Sriwijaya**, Palembang, Indonesia, focusing on **Software Engineering**, **Web Development**, and **Game Development**. My journey is driven by a profound curiosity about complex systems and a commitment to mastering the craft of software creation.
 
@@ -10,6 +9,7 @@ I approach software development with a perfectionist mindset. I strongly emphasi
 * **Clean Over Cluttered:** I constantly strive to write concise code, eliminating redundancies and optimizing performance.
 * **Readable Logic:** While maintaining high efficiency, I ensure that the code's flow remains intuitive, maintainable, and straightforward for other developers to understand.
 
+![Location](https://img.shields.io/badge/Based%20in-Indonesia-crimson?style=flat-square)
 ---
 
 ##  Tech Stack & Tools
